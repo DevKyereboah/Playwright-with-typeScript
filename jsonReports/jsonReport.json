@@ -10,9 +10,7 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {
-      "actualWorkers": 1
-    },
+    "metadata": {},
     "preserveOutput": "always",
     "reporter": [
       [
@@ -41,10 +39,8 @@
       {
         "outputDir": "C:/Users/SarahOwusu/Desktop/PlayWright with TypeScript/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "",
         "name": "",
         "testDir": "C:/Users/SarahOwusu/Desktop/PlayWright with TypeScript",
@@ -59,102 +55,24 @@
     ],
     "shard": null,
     "updateSnapshots": "missing",
-    "updateSourceMethod": "3way",
+    "updateSourceMethod": "patch",
     "version": "1.55.1",
     "workers": 4,
     "webServer": null
   },
-  "suites": [
+  "suites": [],
+  "errors": [
     {
-      "title": "tests\\purchase.test.ts",
-      "file": "tests/purchase.test.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "dashboard page",
-          "ok": false,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 19075,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/\u001b[7maccount\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/\u001b[7mlogin\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://ecommerce-playground.lambdatest.io/index.php?route=account/login\"\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/\u001b[7maccount\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/\u001b[7mlogin\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://ecommerce-playground.lambdatest.io/index.php?route=account/login\"\u001b[22m\n\n    at C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\tests\\purchase.test.ts:6:24",
-                    "location": {
-                      "file": "C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\tests\\purchase.test.ts",
-                      "column": 24,
-                      "line": 6
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 4 |\u001b[39m test(\u001b[32m\"dashboard page\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({page}) \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m     \u001b[36mawait\u001b[39m login(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/account\"\u001b[39m)\u001b[90m// wait for 3 seconds\u001b[39m\n \u001b[90m   |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m\n \u001b[90m 8 |\u001b[39m     \u001b[90m//recod\u001b[39m\n \u001b[90m 9 |\u001b[39m     \u001b[36mconst\u001b[39m editAcountLink \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"//a[normalize-space()='Edit your account information']\"\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\tests\\purchase.test.ts",
-                        "column": 24,
-                        "line": 6
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/\u001b[7maccount\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/\u001b[7mlogin\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://ecommerce-playground.lambdatest.io/index.php?route=account/login\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 4 |\u001b[39m test(\u001b[32m\"dashboard page\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({page}) \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m     \u001b[36mawait\u001b[39m login(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m\"https://ecommerce-playground.lambdatest.io/index.php?route=account/account\"\u001b[39m)\u001b[90m// wait for 3 seconds\u001b[39m\n \u001b[90m   |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m\n \u001b[90m 8 |\u001b[39m     \u001b[90m//recod\u001b[39m\n \u001b[90m 9 |\u001b[39m     \u001b[36mconst\u001b[39m editAcountLink \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"//a[normalize-space()='Edit your account information']\"\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\tests\\purchase.test.ts:6:24\u001b[22m"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2025-10-15T20:36:52.251Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\test-results\\tests-purchase-dashboard-page\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\test-results\\tests-purchase-dashboard-page\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\test-results\\tests-purchase-dashboard-page\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\SarahOwusu\\Desktop\\PlayWright with TypeScript\\tests\\purchase.test.ts",
-                    "column": 24,
-                    "line": 6
-                  }
-                }
-              ],
-              "status": "unexpected"
-            }
-          ],
-          "id": "524797fe9d8f2fe1ba40-ec56e7cebf559415c1ea",
-          "file": "tests/purchase.test.ts",
-          "line": 4,
-          "column": 5
-        }
-      ]
+      "message": "Error: No tests found.\nMake sure that arguments are regular expressions matching test files.\nYou may need to escape symbols like \"$\" or \"*\" and quote the arguments.",
+      "stack": "Error: No tests found.\nMake sure that arguments are regular expressions matching test files.\nYou may need to escape symbols like \"$\" or \"*\" and quote the arguments."
     }
   ],
-  "errors": [],
   "stats": {
-    "startTime": "2025-10-15T20:36:50.269Z",
-    "duration": 22372.939000000246,
+    "startTime": "2025-10-30T08:36:12.273Z",
+    "duration": 62.250999999999976,
     "expected": 0,
     "skipped": 0,
-    "unexpected": 1,
+    "unexpected": 0,
     "flaky": 0
   }
 }

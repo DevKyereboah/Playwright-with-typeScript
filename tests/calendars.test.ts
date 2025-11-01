@@ -11,9 +11,9 @@ test("calendar demo with fill function", async ({page})=>{
 
 test("calendar demo using moment", async ({page})=>{
     await page.goto("https://www.lambdatest.com/selenium-playground/bootstrap-date-picker-demo");
-   await page.locator("input[placeholder='Start date']").click();
-   const mmYY = page.locator("div[class='datepicker-days'] th[class='datepicker-switch']")
-   const prevDate = page.locator("div[class='datepicker-days'] th[class='prev']")
+    await page.locator("input[placeholder='Start date']").click();
+    const mmYY = page.locator("div[class='datepicker-days'] th[class='datepicker-switch']")
+    const prevDate = page.locator("div[class='datepicker-days'] th[class='prev']")
     const nextDate = page.locator("//div[@class='datepicker-days']//th[@class='next'][normalize-space()='»']");
 
    await prevDate.click()
